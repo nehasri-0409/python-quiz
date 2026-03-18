@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% block title %}PyQuiz — Test Your Python Knowledge{% endblock %}
+
+{% block content %}
+<main class="home-page">
+    <div class="home-container">
+        <div class="hero-left">
+            <div class="tag-line">
+                <span class="tag-dot"></span>
+                <span>PYTHON MASTERY TEST</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">How well</span>
+                <span class="title-line accent">do you</span>
+                <span class="title-line">know Python?</span>
+            </h1>
+            <p class="hero-desc">10 curated questions across beginner, intermediate, and advanced topics. No guessing — explanations included.</p>
+
+            <div class="stats-row">
+                <div class="stat-item">
+                    <span class="stat-num">15</span>
+                    <span class="stat-label">Questions</span>
+                </div>
+                <div class="stat-divider">|</div>
+                <div class="stat-item">
+                    <span class="stat-num">3</span>
+                    <span class="stat-label">Difficulty Levels</span>
+                </div>
+                <div class="stat-divider">|</div>
+                <div class="stat-item">
+                    <span class="stat-num">~5</span>
+                    <span class="stat-label">Minutes</span>
+                </div>
+            </div>
+
+            <a href="/quiz" class="start-btn">
+                <span>Start Quiz</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+        </div>
+
+        <div class="hero-right">
+            <div class="code-card">
+                <div class="code-card-header">
+                    <div class="dot red"></div>
+                    <div class="dot yellow"></div>
+                    <div class="dot green"></div>
+                    <span class="filename">quiz_intro.py</span>
+                </div>
+                <div class="code-body">
+                    <div class="code-line"><span class="kw">def</span> <span class="fn">are_you_ready</span>():</div>
+                    <div class="code-line indent"><span class="str">"""Test your Python knowledge"""</span></div>
+                    <div class="code-line indent"><span class="kw">topics</span> = [</div>
+                    <div class="code-line indent2"><span class="str">"Data Types"</span>,</div>
+                    <div class="code-line indent2"><span class="str">"OOP & Classes"</span>,</div>
+                    <div class="code-line indent2"><span class="str">"Functions"</span>,</div>
+                    <div class="code-line indent2"><span class="str">"Generators"</span>,</div>
+                    <div class="code-line indent2"><span class="str">"Decorators"</span>,</div>
+                    <div class="code-line indent">]</div>
+                    <div class="code-line indent"><span class="kw">return</span> <span class="fn">quiz</span>(topics)</div>
+                    <div class="code-line">&nbsp;</div>
+                    <div class="code-line"><span class="fn">are_you_ready</span>()</div>
+                    <div class="code-line comment"># → Let's find out! 🐍</div>
+                </div>
+            </div>
+
+            <div class="difficulty-pills">
+                <div class="pill easy">● Easy</div>
+                <div class="pill medium">● Medium</div>
+                <div class="pill hard">● Hard</div>
+            </div>
+        </div>
+    </div>
+</main>
+{% endblock %}
